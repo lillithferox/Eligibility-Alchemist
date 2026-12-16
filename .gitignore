@@ -1,0 +1,9 @@
+.env
+.env.*
+*.pem
+*.key
+private/
+local-profiles/
+node_modules/
+__pycache__/
+.DS_Store
