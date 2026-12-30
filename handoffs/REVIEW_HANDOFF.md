@@ -3,9 +3,9 @@ This is a prototype specification, not a validated production system.
 
 Read in order:
 1. [AGENTS.md](../AGENTS.md)
-2. [Canonical architecture](../canonical/v1.0/MODULAR_ARCHITECTURE.md)
-3. [Canonical master prompt](../canonical/v1.0/MASTER_PROMPT.md)
-4. [Canonical intake](../canonical/v1.0/INTAKE_MODULE.md)
+2. [Canonical architecture](../canonical/v2.0/MODULAR_ARCHITECTURE.md)
+3. [Canonical master prompt](../canonical/v2.0/MASTER_PROMPT.md)
+4. [Canonical intake](../canonical/v2.0/INTAKE_MODULE.md)
 5. [Research provenance](../research/RESEARCH_PROVENANCE.md)
 6. [Discovery seeds](../research/DISCOVERY_SEEDS.md)
 7. [Implementation specification](../development/IMPLEMENTATION_SPEC.md)

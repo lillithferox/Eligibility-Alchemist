@@ -1,5 +1,5 @@
 # Proposed implementation design
-Status: proposed, not implemented. Canonical v1.0 remains unchanged.
+Status: proposed, not implemented. Canonical v2.0 is the active research prompt; implementation proposals remain separate.
 
 Use a lightweight orchestrator with independently callable modules, shared structured context, evidence ledger, deduplication, and a bounded research loop. Keep personal profile data separate from public evidence; minimize sensitive data sent to external search services. Use synthetic or consented profiles for evaluation.
 

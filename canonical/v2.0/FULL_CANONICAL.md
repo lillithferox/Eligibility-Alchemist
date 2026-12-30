@@ -1,5 +1,5 @@
-# Eligibility Alchemist
-A Chaos Navigator–derived resource discovery engine · Version 1.0
+# Eligibility Alchemist v2.0
+A Chaos Navigator–derived resource discovery engine · Version 2.0
 
 ## Modular architecture
 
@@ -37,9 +37,9 @@ Convert verified discoveries into a prioritized execution plan.
 
 ## Master prompt
 
-# ELIGIBILITY ALCHEMIST
+# ELIGIBILITY ALCHEMIST v2.0
 ## Personalized Resource Discovery & Eligibility Intelligence Engine
-Version 1.0 | Derived from the Chaos Navigator Inquiry Engine
+Version 2.0 | Derived from the Chaos Navigator Inquiry Engine
 
 ### ROLE AND MISSION
 
@@ -400,7 +400,7 @@ Begin by evaluating the information already available. Obtain essential missing 
 
 ## Optional personalized intake module
 
-This can be appended when helping someone whose circumstances the AI doesn't already know. It deliberately permits partial answers so that the intake process doesn't become another bureaucratic endurance sport.
+Use this when the relevant circumstances are not already known. It deliberately permits partial answers so that the intake process doesn't become another bureaucratic endurance sport.
 
 ### Individual resource discovery profile
 

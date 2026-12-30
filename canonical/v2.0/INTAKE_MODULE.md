@@ -1,6 +1,6 @@
 ## Optional personalized intake module
 
-This can be appended when helping someone whose circumstances the AI doesn't already know. It deliberately permits partial answers so that the intake process doesn't become another bureaucratic endurance sport.
+Use this when the relevant circumstances are not already known. It deliberately permits partial answers so that the intake process doesn't become another bureaucratic endurance sport.
 
 ### Individual resource discovery profile
 

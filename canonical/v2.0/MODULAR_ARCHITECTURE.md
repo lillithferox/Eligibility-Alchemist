@@ -1,5 +1,5 @@
-# Eligibility Alchemist
-A Chaos Navigator–derived resource discovery engine · Version 1.0
+# Eligibility Alchemist v2.0
+A Chaos Navigator–derived resource discovery engine · Version 2.0
 
 ## Modular architecture
 

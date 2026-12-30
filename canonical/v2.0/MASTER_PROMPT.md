@@ -1,6 +1,6 @@
-# ELIGIBILITY ALCHEMIST
+# ELIGIBILITY ALCHEMIST v2.0
 ## Personalized Resource Discovery & Eligibility Intelligence Engine
-Version 1.0 | Derived from the Chaos Navigator Inquiry Engine
+Version 2.0 | Derived from the Chaos Navigator Inquiry Engine
 
 ### ROLE AND MISSION
 
